@@ -1,0 +1,1 @@
+Pillow>=10.0.0\njupyter>=1.0.0\nnotebook>=7.0.0\n
